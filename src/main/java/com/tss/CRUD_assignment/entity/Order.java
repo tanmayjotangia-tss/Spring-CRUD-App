@@ -11,10 +11,11 @@ import java.util.List;
 @Entity
 @Data
 @RequiredArgsConstructor
+@Table(name = "orders")
 public class Order {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long orderId;
+    private Long id;
     private LocalDateTime orderDate;
     private double orderPrice;
     private String orderStatus;
